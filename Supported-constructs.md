@@ -5,7 +5,7 @@
 - *Concatenation:* Match left followed by right subexpression.
 - *Empty:* Match nothing.
 - *Match:* Match a set of inputs.
-- *Quantified:* Repetition min..max times of the subexpression match (Optional = 0..1, Any = 0..*, OneOrMore = 1..*, or arbitrary repetitions).
+- *Quantified:* Repetition min..max times of the subexpression match (Optional = 0..1, Kleene = 0..n, Any = 1..n, or arbitrary repetitions).
 
 ## Unicode text `RegexExpression`
 
@@ -41,5 +41,5 @@
 - `{min}` Exactly min (integer) occurences of preceding match
 - `{min,}` At least min (integer) occurences of preceding match
 - `{min,max}` Between min (integer) and max (integer) occurences of preceding match
-- ` ` Whitespace, customizable behavior (to optionally ignore pattern literal whitespace)
+- `    ` Whitespace, customizable behavior (to optionally ignore pattern literal whitespace)
 - `/` Forward-slash, customizable behavior (for instance to detect `/` as end of an embedded expression)
